@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Você tem aura?</title>
+</head>
+
+<body>
+    <h1>Você tem aura?</h1>
+
+    <input id="resposta" placeholder="Digite sua resposta">
+
+    <button onclick="verificar()">Responder</button>
+
+    <h2 id="resultado"></h2>
+
+    <script>
+        function verificar() {
+            let resposta = document.getElementById("resposta").value.toLowerCase();
+
+            if (["sim", "ss", "zim", "sin"].includes(resposta)) {
+                document.getElementById("resultado").innerText = "Mentiroso 😂";
+            } 
+            else if (resposta == "não") {
+                document.getElementById("resultado").innerText = "Gosto da honestidade de vocês 😎";
+            }
+            else {
+                document.getElementById("resultado").innerText = "Responda sim ou não!";
+            }
+        }
+    </script>
+</body>
+</html>
